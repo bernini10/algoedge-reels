@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>__IDENTITY_CSS__</style>
+<style>
+  /* T1 SINAL — textura de terminal (v2 aprovada): grelha fina verde tenue
+     em dois passos (27px/216px) + scanlines horizontais */
+  .grid {
+    background-image:
+      repeating-linear-gradient(0deg, rgba(0,229,160,.020) 0px, rgba(0,229,160,.020) 2px, transparent 2px, transparent 9px),
+      linear-gradient(rgba(0,229,160,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,229,160,.045) 1px, transparent 1px),
+      linear-gradient(rgba(255,255,255,.020) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.020) 1px, transparent 1px);
+    background-size:100% 100%, 216px 216px, 216px 216px, 27px 27px, 27px 27px;
+  }
+  .sig-kicker { margin-top:120px; font-size:32px; font-weight:700; letter-spacing:.24em;
+    text-transform:uppercase; color:#00E5A0; }
+  .sig-pair { margin-top:30px; font-size:150px; font-weight:800; letter-spacing:-.02em; line-height:1.02; }
+  .sig-pair .quote { color:#5B677A; font-weight:600; font-size:64px; }
+  .badges { display:flex; gap:22px; margin-top:52px; align-items:center; }
+  .badge-long { background:#00E5A0; color:#0A0E17; font-size:44px; font-weight:800;
+    letter-spacing:.12em; padding:16px 42px; border-radius:12px; }
+  .badge-short { background:#FF5C5C; color:#0A0E17; font-size:44px; font-weight:800;
+    letter-spacing:.12em; padding:16px 42px; border-radius:12px; }
+  .badge-out { border:3px solid #2A3342; color:#B8C2D0; font-size:38px; font-weight:700;
+    letter-spacing:.10em; padding:15px 36px; border-radius:12px; }
+  .sig-sub { margin-top:64px; font-size:42px; line-height:1.5; color:#B8C2D0; font-weight:500;
+    max-width:880px; white-space:pre-line; }
+  .sig-sub b { color:#EDF2F7; }
+  .save-hint { margin-top:70px; display:flex; align-items:center; gap:20px;
+    font-size:34px; color:#00E5A0; font-weight:700; letter-spacing:.06em; }
+  .save-hint .arr { font-size:44px; }
+
+  .panel { margin-top:96px; border:2px solid rgba(0,229,160,.35); border-radius:20px;
+    background:rgba(13,19,33,.92); overflow:hidden; }
+  .panel-head { display:flex; justify-content:space-between; align-items:center;
+    padding:30px 44px; background:rgba(0,229,160,.08); border-bottom:1px solid rgba(0,229,160,.25); }
+  .panel-title { font-size:34px; font-weight:800; letter-spacing:.10em; }
+  .panel-tag { font-size:27px; color:#00E5A0; font-weight:700; letter-spacing:.14em; }
+  .row { display:flex; justify-content:space-between; align-items:baseline;
+    padding:34px 44px; border-bottom:1px solid rgba(255,255,255,.06); }
+  .row:last-child { border-bottom:none; }
+  .row .lab { font-size:30px; font-weight:700; letter-spacing:.16em; color:#8A97AB; }
+  .row .val { font-size:56px; font-weight:800; white-space:nowrap; }
+  .row.entry { border-left:10px solid #00E5A0; background:rgba(0,229,160,.07); }
+  .row.entry .lab, .row.entry .val { color:#00E5A0; }
+  .row.entry .val { font-size:68px; }
+  .row.stop { border-left:10px solid #FF5C5C; background:rgba(255,92,92,.07); }
+  .row.stop .lab, .row.stop .val { color:#FF7A7A; }
+  .row.stop .val { font-size:68px; }
+  .row .why { display:block; font-size:26px; color:#8A97AB; font-weight:500;
+    letter-spacing:0; margin-top:10px; max-width:520px; line-height:1.4; }
+  .trigger { margin-top:52px; font-size:34px; line-height:1.55; color:#B8C2D0; max-width:880px;
+    white-space:pre-line; }
+  .trigger b { color:#EDF2F7; }
+  .t1cta-title { margin-top:170px; font-size:104px; font-weight:800; line-height:1.1; letter-spacing:-.01em; }
+  .t1cta-title b { color:#00E5A0; }
+  .t1cta-link { margin-top:70px; font-size:56px; font-weight:800; color:#00E5A0; }
+  .t1cta-note { margin-top:56px; font-size:34px; color:#B8C2D0; line-height:1.55; max-width:860px;
+    white-space:pre-line; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="topbar">
+    <div class="brand"><span class="algo">ALGO</span><span class="edge">EDGE</span></div>
+    <div class="slideno">__SLIDENO__</div>
+  </div>
+  __CONTENT__
+  <div class="spacer"></div>
+  <div class="dots">__DOTS__</div>
+  <div class="footer">
+    <div class="handle">@algoedge_hq</div>
+    <div class="disclaimer">__DISCLAIMER__</div>
+  </div>
+</body>
+</html>

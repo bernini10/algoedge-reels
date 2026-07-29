@@ -1,0 +1,11 @@
+# EXEMPLO — corre o poller de rascunhos a cada 2 minutos.
+[Unit]
+Description=AlgoEdge - corre o poller de rascunhos a cada 2 minutos
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=2min
+Unit=algoedge-review-poller.service
+
+[Install]
+WantedBy=timers.target

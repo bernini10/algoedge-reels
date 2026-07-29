@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "ANÁLISE BTC",
+      "title": "BTC rejeitou os $118.500 pela 3ª vez.",
+      "body": "O que isso significa para esta semana →"
+    },
+    {
+      "kind": "content",
+      "kicker": "CONTEXTO",
+      "title": "O mercado está num ponto de decisão.",
+      "body": "Preço comprimido entre a resistência dos $118.5K e o suporte dos $114K.\n\nVolume a cair há 4 dias — alguém vai ceder."
+    },
+    {
+      "kind": "content",
+      "kicker": "NÍVEIS-CHAVE",
+      "title": "Os números que importam:",
+      "body": "Resistência: $118.500\nSuporte: $114.000\nGatilho de rompimento: fecho diário acima de $119K"
+    },
+    {
+      "kind": "content",
+      "kicker": "INVALIDAÇÃO",
+      "title": "Onde esta leitura morre:",
+      "body": "Fecho abaixo de $113.800 invalida o cenário.\n\nSem stop definido não há trade — há aposta.",
+      "accent": "danger"
+    },
+    {
+      "kind": "cta",
+      "kicker": "",
+      "title": "Acompanhamos este nível em tempo real.",
+      "body": "Quando tocar, sai primeiro no nosso Telegram.\n\n→ Link na bio\n\nGuarda este post para acompanhar."
+    }
+  ]
+}

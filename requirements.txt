@@ -1,0 +1,10 @@
+# pip install -r requirements.txt
+anthropic
+requests
+playwright
+
+# Depois de instalar o playwright, instala o browser de render:
+#   playwright install chromium
+#
+# Dependencias de SISTEMA (fora do pip), necessarias para gerar os Reels:
+#   ffmpeg / ffprobe  (https://ffmpeg.org)

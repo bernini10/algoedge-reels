@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; }
+  body {
+    font-family:'Inter','DejaVu Sans',Arial,sans-serif;
+    background:
+      radial-gradient(ellipse 900px 700px at 85% -10%, rgba(0,229,160,.13), transparent 60%),
+      radial-gradient(ellipse 700px 600px at -10% 110%, rgba(0,140,255,.10), transparent 55%),
+      #0A0E17;
+    color:#EDF2F7;
+    display:flex; flex-direction:column;
+    padding:72px 84px 60px 84px;
+    position:relative;
+  }
+  .grid {
+    position:absolute; inset:0; pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+    background-size:54px 54px;
+  }
+  .topbar { display:flex; justify-content:space-between; align-items:center; }
+  .brand { font-size:34px; font-weight:800; letter-spacing:.14em; }
+  .brand .algo { color:#EDF2F7; } .brand .edge { color:#00E5A0; }
+  .slideno { font-size:26px; color:#5B677A; font-weight:600; letter-spacing:.08em; }
+  .kicker {
+    margin-top:78px; font-size:30px; font-weight:700; letter-spacing:.22em;
+    text-transform:uppercase; color:__ACCENT__;
+  }
+  .kicker:empty { display:none; }
+  .title { margin-top:26px; font-weight:800; line-height:1.13; letter-spacing:-.01em; }
+  .title.big { font-size:92px; }
+  .title.mid { font-size:64px; }
+  .body { margin-top:40px; font-size:40px; line-height:1.5; color:#B8C2D0; font-weight:500; white-space:pre-line; }
+  .body:empty { display:none; }
+  .accent-bar { width:120px; height:8px; background:__ACCENT__; border-radius:4px; margin-top:34px; }
+  .spacer { flex:1; }
+  .footer { display:flex; justify-content:space-between; align-items:flex-end; }
+  .handle { font-size:28px; color:#5B677A; font-weight:600; }
+  .disclaimer { font-size:22px; color:#3D4757; max-width:560px; text-align:right; line-height:1.35; }
+  .disclaimer:empty { display:none; }
+  .dots { position:absolute; bottom:130px; left:84px; display:flex; gap:12px; }
+  .dot { width:14px; height:14px; border-radius:50%; background:#2A3342; }
+  .dot.on { background:__ACCENT__; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="topbar">
+    <div class="brand"><span class="algo">ALGO</span><span class="edge">EDGE</span></div>
+    <div class="slideno">__SLIDENO__</div>
+  </div>
+  <div class="kicker">__KICKER__</div>
+  <div class="title __TITLESIZE__">__TITLE__</div>
+  <div class="accent-bar"></div>
+  <div class="body">__BODY__</div>
+  <div class="spacer"></div>
+  <div class="dots">__DOTS__</div>
+  <div class="footer">
+    <div class="handle">@algoedge_hq</div>
+    <div class="disclaimer">__DISCLAIMER__</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+# EXEMPLO — substitui <CAMINHO_DO_TEU_PROJETO> antes de instalar.
+# Serve carousel/public/ por HTTP para a Graph API do Instagram ir buscar
+# as imagens. O host/porta publicos devem corresponder ao IG_IMG_BASE_URL
+# do .env (ex.: http://<O_TEU_HOST>:8787).
+[Unit]
+Description=AlgoEdge carousel image server (serve-only)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=<CAMINHO_DO_TEU_PROJETO>/carousel/public
+ExecStart=/usr/bin/python3 -m http.server 8787 --bind 0.0.0.0
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=false
+ReadOnlyPaths=/
+ReadWritePaths=<CAMINHO_DO_TEU_PROJETO>/carousel/public
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,21 @@
+# segredos
+.env
+
+# backups e estado local
+*.bak*
+*.db
+.telegram_update_offset
+
+# artefactos python
+__pycache__/
+
+# outputs de teste e media gerada
+test_output*/
+*.mp4
+
+# musica local (licenciamento proprio de cada utilizador)
+audio/**/*.mp3
+
+# imagens temporarias servidas ao Instagram
+public/*
+!public/.gitkeep

@@ -1,0 +1,11 @@
+# EXEMPLO — substitui <CAMINHO_DO_TEU_PROJETO> antes de instalar.
+# Processa as decisoes (botoes) tomadas no Telegram sobre os rascunhos.
+[Unit]
+Description=AlgoEdge - poller de decisoes de rascunhos (Telegram callbacks)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=<CAMINHO_DO_TEU_PROJETO>
+EnvironmentFile=<CAMINHO_DO_TEU_PROJETO>/.env
+ExecStart=/usr/bin/python3 <CAMINHO_DO_TEU_PROJETO>/telegram_review.py poll-once

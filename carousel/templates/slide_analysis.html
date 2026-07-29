@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>__IDENTITY_CSS__</style>
+<style>
+  /* T2 ANALISE — protagonismo invertido (v2 aprovada): faixas full-bleed
+     verde #00E5A0 com texto escuro, base em gradiente #0A0E17->#101828 */
+  body { background:linear-gradient(180deg, #0A0E17 0%, #101828 100%); }
+  .grid { background-image:none; }
+  .kicker { margin-top:110px; font-size:30px; font-weight:700; letter-spacing:.22em;
+    text-transform:uppercase; color:#00E5A0; }
+  .kicker.dg { color:#FF7A7A; }
+  .title { margin-top:28px; font-weight:800; line-height:1.13; letter-spacing:-.01em; font-size:88px; }
+  .body { margin-top:44px; font-size:41px; line-height:1.55; color:#B8C2D0; font-weight:500;
+    white-space:pre-line; max-width:880px; }
+  .accent-bar { width:120px; height:8px; background:#00E5A0; border-radius:4px; margin-top:36px; }
+  .accent-bar.dg { background:#FF5C5C; }
+  .right { align-self:flex-end; text-align:right; }
+  .right.body { margin-left:auto; }
+  .band { margin:96px -84px 0 -84px; padding:72px 84px; background:#00E5A0; color:#0A0E17; }
+  .band .b-kicker { font-size:30px; font-weight:800; letter-spacing:.22em;
+    text-transform:uppercase; color:#0A0E17; opacity:.72; }
+  .band .b-title { margin-top:24px; font-weight:800; line-height:1.12;
+    letter-spacing:-.01em; font-size:84px; color:#0A0E17; }
+  .band .b-big { margin-top:26px; font-size:112px; font-weight:800;
+    letter-spacing:-.02em; color:#0A0E17; white-space:nowrap; }
+  .band .b-sub { margin-top:26px; font-size:38px; line-height:1.5; color:#0A0E17;
+    font-weight:600; max-width:880px; white-space:pre-line; }
+  .band.center { text-align:center; }
+  .center-wrap { flex:3; display:flex; flex-direction:column; justify-content:center; }
+  .statrow { display:flex; justify-content:center; gap:70px; margin-top:120px; }
+  .stat { text-align:center; }
+  .stat .n { font-size:66px; font-weight:800; }
+  .stat .l { margin-top:14px; font-size:26px; font-weight:700; letter-spacing:.14em; color:#8A97AB;
+    text-transform:uppercase; }
+  .lead { margin-top:190px; font-size:44px; line-height:1.55; color:#B8C2D0; font-weight:500;
+    white-space:pre-line; max-width:880px; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="topbar">
+    <div class="brand"><span class="algo">ALGO</span><span class="edge">EDGE</span></div>
+    <div class="slideno">__SLIDENO__</div>
+  </div>
+  __CONTENT__
+  <div class="spacer"></div>
+  <div class="dots">__DOTS__</div>
+  <div class="footer">
+    <div class="handle">@algoedge_hq</div>
+    <div class="disclaimer">__DISCLAIMER__</div>
+  </div>
+</body>
+</html>
